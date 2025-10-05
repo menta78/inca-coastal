@@ -11,4 +11,3 @@ dependencies:
   - netcdf4
   - dask
   - cartopy
-  - cartopy
