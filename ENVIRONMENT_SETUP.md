@@ -51,6 +51,22 @@ If you prefer to create the environment manually or need to customize it:
   - matplotlib: Plotting and visualization
   - xarray: N-dimensional labeled arrays
   - netcdf4: NetCDF file format support
+  - cartopy: Cartographic projections and geospatial data processing
+
+## Development Environment Configuration
+
+### Environment Paths (System-specific)
+- **Environment Path**: `D:\Programs\Miniforge3-25.3.1\envs\inca-coastal`
+- **Activation Command**: `call D:\Programs\Miniforge3-25.3.1\Scripts\activate.bat inca-coastal`
+- **Direct Python Path**: `D:\Programs\Miniforge3-25.3.1\envs\inca-coastal\python.exe`
+
+### Quick Setup Scripts
+To activate the environment quickly, you can use:
+```batch
+activate_env.bat
+```
+
+This batch file automatically activates the conda environment and provides a ready-to-use command prompt.
 
 ## Updating the Environment
 
@@ -102,3 +118,18 @@ If you get a "conda not found" error, you may need to:
 - This environment is specifically configured for coastal data analysis and modeling
 - All packages are installed from conda-forge channel for better compatibility
 - The environment includes all necessary dependencies for working with NetCDF files and scientific data processing
+
+## Project Structure
+
+### Main Scripts
+- **SWH Processing**: Scripts located in `swh/` directory for significant wave height analysis
+- **SLA Analysis**: Scripts located in `rsl/` directory for sea level anomaly processing
+
+### Quick Run Scripts
+- `run_sla_visualization.bat` - Execute SLA visualization with proper environment activation
+- `activate_env.bat` - Quick environment activation
+
+### Data Processing
+- SWH data: Processed and visualized through scripts in `swh/` directory
+- SLA data: Copernicus Marine data analysis through scripts in `rsl/` directory
+- All outputs saved to `plots/` directory with appropriate subdirectories
